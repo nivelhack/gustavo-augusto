@@ -1,4 +1,4 @@
-# gustavo-augusto
+
 # Gustavo Augusto Silva Santos — Cibersegurança & Automação em Python
 
 Profissional em formação na área de **Segurança da Informação**, com base teórica validada por certificações reconhecidas (incluindo o **Google Cybersecurity Certificate**) e foco prático em defesa cibernética, análise de vulnerabilidades e automação com **Python**.
