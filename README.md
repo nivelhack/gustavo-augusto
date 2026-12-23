@@ -13,9 +13,10 @@ Atuar em oportunidades de **Cibersegurança (SOC / Blue Team / Análise de Segur
 ## 🏆 Certificações e Formações
 - **Google Cybersecurity Certificate** — Google *(Fundamentos de segurança, SIEM, Linux, SQL, redes e resposta a incidentes)*
 - **[Google Cybersecurity Certificate](https://coursera.org/verify/professional-cert/HVN326LX317D)** — Google
-- 
+
 - **Hackers do Bem** — Formação prática em Cibersegurança
 **[Hackers do bem-Nivelamento]** - https://ava.hackersdobem.org.br/mod/customcert/verify_certificate.php?contextid=366&code=1VoH0L4cdZ&qrcode=1
+  
 **[Hackers do bem-Básico]** - https://ava.hackersdobem.org.br/mod/customcert/verify_certificate.php?contextid=719332&code=ZRVcI9iXZn&qrcode=1
 
 - **Cursos Técnicos de TI e Segurança** — SENAI
