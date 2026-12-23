@@ -40,7 +40,7 @@ Atuar em oportunidades de **Cibersegurança (SOC / Blue Team / Análise de Segur
 
 - **https://github.com/nivelhack/verificador-senhas-python**
 
-- **https://github.com/nivelhack/checklist-seguranca-basica**]
+- **https://github.com/nivelhack/checklist-seguranca-basica** ]
 
 - **Checklist de Segurança Básica** — Guia prático de hardening e boas práticas para pequenos ambientes e redes domésticas.
 - **Analisador de Força de Senhas (Python)** — Script em linha de comando que avalia entropia e critérios de complexidade de senhas.
