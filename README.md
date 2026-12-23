@@ -36,7 +36,10 @@ Atuar em oportunidades de **Cibersegurança (SOC / Blue Team / Análise de Segur
 ---
 
 ## 📂 Projetos e Laboratórios Práticos
-[                                          ]
+[-**https://github.com/nivelhack/analisador-logs-python**
+-**https://github.com/nivelhack/verificador-senhas-python**
+-**https://github.com/nivelhack/checklist-seguranca-basica**]
+
 - **Checklist de Segurança Básica** — Guia prático de hardening e boas práticas para pequenos ambientes e redes domésticas.
 - **Analisador de Força de Senhas (Python)** — Script em linha de comando que avalia entropia e critérios de complexidade de senhas.
 - **Análise de Logs (Python)** — Script voltado para leitura de logs e identificação de padrões de falha ou tentativas de acesso.
